@@ -6,6 +6,8 @@ html {
 
 body {
   font-family: 'Crimson Text', serif;
+  /* keep "fi"/"fl" as separate characters in extracted PDF text */
+  font-variant-ligatures: none;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -27,114 +29,75 @@ i {
 }
 
 .top-block {
-  margin: 0 auto 2rem;
+  margin: 0 auto 1.5rem;
   padding-bottom: 1rem;
   border-bottom: 0.2rem solid #212121;
+  text-align: center;
 }
 .top-block__name {
   font-size: 2.8rem;
-  text-align: center;
   font-weight: 700;
+  margin: 0;
 }
 .top-block__address {
   font-size: 2rem;
   font-weight: 600;
-  display: block;
-  grid-template-columns: 1fr 1fr;
-  width: 100%;
-}
-.top-block__address-center {
-  text-align: center;
-}
-.top-block__address-left {
-  text-align: left;
-}
-.top-block__address-right {
-  text-align: right;
-}
-.top-block__address-spacer::after {
-  content: '|';
-  margin: 0 5px;
+  margin: 0;
 }
 
 .section {
-  /* border-top: 0.2rem solid #212121; */
   padding-top: 0.5rem;
-  margin-bottom: 1rem;
+  margin-bottom: 0.6rem;
 }
 .section__label {
   text-transform: uppercase;
   text-decoration: underline;
   font-size: 1.8rem;
-  margin-bottom: 0.75rem;
-}
-.section__label span {
-  margin: 0 0.1rem;
   font-weight: 700;
   letter-spacing: 0.1rem;
+  margin: 0 0 0.75rem;
 }
 
-.experience__item {
-  margin-bottom: 4px;
+.item {
+  margin-bottom: 0.6rem;
 }
-.experience__item:after {
-  content: '';
-  display: table;
-  clear: both;
+.item__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2rem;
 }
-.experience__date {
-  width: 17%;
-  min-height: 0.01rem;
-  float: left;
-  line-height: 2.75rem;
-}
-.experience__info {
-  float: left;
-  width: 83%;
-  margin-top: -0.2rem;
-}
-.experience__title {
-  margin-bottom: 0;
-}
-.experience__title:after {
-  content: '';
-  display: table;
-  clear: both;
-}
-.experience__title-text {
+.item__title {
   font-size: 2.2rem;
-  width: 75%;
-  float: left;
   font-weight: 600;
+  margin: 0;
 }
-.section-full .experience__title-text {
-  width: 100%;
+.item__date {
+  flex-shrink: 0;
+  white-space: nowrap;
 }
-.experience__title-location {
+.item__sub {
+  font-style: italic;
+}
+.item__location {
   font-size: 1.6rem;
-  width: 25%;
-  float: left;
-  text-align: right;
-  line-height: 2.75rem;
+  flex-shrink: 0;
 }
-.experience__text {
-  width: 85%;
+.item__text {
+  margin: 0 0 0.5rem;
 }
-.section-full .experience__text {
-  width: 100%;
-}
-.experience__text > p {
-  margin-top: 0;
-  margin-bottom: 0.5rem;
-}
-.experience__text span {
-  text-decoration: underline;
-}
-.experience__text ul,
-.experience__text ol {
+.item ul {
   margin: 0 0 0.8rem;
-  list-style-position: outside;
-  padding-left: 5rem;
+  padding-left: 3rem;
+}
+
+.skills {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.skills strong {
+  font-weight: 600;
 }
 
 sup {

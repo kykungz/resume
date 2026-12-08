@@ -1,72 +1,73 @@
-export const render = (data) => {
-  const headers = document.querySelectorAll('.header-data')
-  const educationEl = document.getElementById('education-data')
-  const experienceEl = document.getElementById('experience-data')
-  const awardsEl = document.getElementById('awards-data')
-  const speakerEl = document.getElementById('speaker-data')
-  const extraEl = document.getElementById('extra-data')
+// Markup is kept single-column, semantic (h1/h2/h3/ul) and in reading order
+// (title before date) so ATS parsers extract the PDF text correctly.
 
-  const createItem = ({ date, title, location, description, list }) => {
-    const listEl = list
+const createItem = ({ date, role, org, title, location, description, list }) => {
+  const heading = role ?? title
+
+  const subRow =
+    org || (location && !role)
       ? /* html */ `
-      <ul>${list.map((item) => /* html */ `<li>${item}</li>`).join('')}</ul>
-    `
+        <div class="item__row item__sub">
+          <span class="item__org">${org ?? ''}</span>
+          ${location ? /* html */ `<span class="item__location">${location}</span>` : ''}
+        </div>
+      `
       : ''
 
-    const locationEl = location
-      ? /* html */ `<div class="experience__title-location">${location}</div>`
-      : ''
+  const listEl = list
+    ? /* html */ `<ul>${list.map((item) => /* html */ `<li>${item}</li>`).join('')}</ul>`
+    : ''
 
-    return /* html */ `
-    <div class="experience__item">
-      <div class="experience__date">${date}</div>
-      <div class="experience__info">
-        <div class="experience__title">
-          <div class="experience__title-text">${title}</div>
-          ${locationEl}
-        </div>
-        <div class="experience__text">
-          <p>${description}</p>
-          ${listEl}
-        </div>
+  return /* html */ `
+    <article class="item">
+      <div class="item__row">
+        <h3 class="item__title">${heading}</h3>
+        <span class="item__date">${date}</span>
       </div>
-    </div>
+      ${subRow}
+      ${description ? /* html */ `<p class="item__text">${description}</p>` : ''}
+      ${listEl}
+    </article>
   `
+}
+
+const createSkills = (skills) => /* html */ `
+  <ul class="skills">
+    ${skills
+      .map(
+        ({ label, value }) =>
+          /* html */ `<li><strong>${label}:</strong> ${value}</li>`,
+      )
+      .join('')}
+  </ul>
+`
+
+const createHeader = () => /* html */ `
+  <header class="top-block">
+    <h1 class="top-block__name">Kongpon Charanwattanakit</h1>
+    <p class="top-block__address">
+      Bangkok, Thailand | <a href="tel:+66929959151">+66 92 995 9151</a> |
+      <a href="mailto:jackykongpon@gmail.com">jackykongpon@gmail.com</a>
+    </p>
+    <p class="top-block__address">
+      <a href="https://github.com/kykungz">github.com/kykungz</a> |
+      <a href="https://linkedin.com/in/kykungz">linkedin.com/in/kykungz</a>
+    </p>
+  </header>
+`
+
+export const render = (data) => {
+  document.querySelector('.header-data').innerHTML = createHeader()
+
+  const fill = (id, html) => {
+    const el = document.getElementById(id)
+    if (el) el.innerHTML = html
   }
 
-  const createHeader = () => {
-    return /* html */ `
-      <div class="top-block">
-        <div class="top-block__name">Kongpon Charanwattanakit</div>
-        <div class="top-block__address">
-          <div class="top-block__address-center">
-            Bangkok, Thailand
-            <span class="top-block__address-spacer"></span>
-            <a href="tel:0942545936">+669 2995 9151</a>
-            <span class="top-block__address-spacer"></span>
-            <a href="mailto:jackykongpon@gmail.com">jackykongpon@gmail.com</a>
-          </div>
-          <div class="top-block__address-center">
-            <!--
-              <a href="https://kykungz.github.io" target="__blank">kykungz.github.io</a>
-              <span class="top-block__address-spacer"></span>
-            -->
-            <a href="https://github.com/kykungz" target="__blank">github.com/kykungz</a>
-            <span class="top-block__address-spacer"></span>
-            <a href="https://linkedin.com/in/kykungz" target="__blank">linkedin.com/in/kykungz</a>
-          </div>
-        </div>
-      </div>
-    `
-  }
-
-  headers.forEach((headerEl) => {
-    headerEl.innerHTML = createHeader()
-  })
-
-  educationEl.innerHTML = data.education.map(createItem).join('')
-  experienceEl.innerHTML = data.experience.map(createItem).join('')
-  awardsEl.innerHTML = data.awards.map(createItem).join('')
-  speakerEl.innerHTML = data.speaker.map(createItem).join('')
-  extraEl.innerHTML = data.extra.map(createItem).join('')
+  fill('skills-data', createSkills(data.skills))
+  fill('education-data', data.education.map(createItem).join(''))
+  fill('experience-data', data.experience.map(createItem).join(''))
+  fill('awards-data', data.awards.map(createItem).join(''))
+  fill('speaker-data', data.speaker.map(createItem).join(''))
+  fill('extra-data', data.extra.map(createItem).join(''))
 }

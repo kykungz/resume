@@ -1,7 +1,8 @@
-import { awards, education, experience, extra, speaker } from './data.js'
+import { awards, education, experience, extra, skills, speaker } from './data.js'
 import { render } from './render.js'
 
 const short = {
+  skills,
   education: [education.ku],
   experience: [experience.nansen, experience.apeboard, experience.scb10x],
   speaker: [

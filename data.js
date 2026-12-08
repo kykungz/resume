@@ -1,16 +1,40 @@
+export const skills = [
+  {
+    label: 'Languages',
+    value: 'TypeScript, JavaScript, HTML, CSS, Ruby, Java',
+  },
+  {
+    label: 'Frameworks',
+    value:
+      'React, Next.js, React Native, Redux, Vue.js, Node.js, Express.js, GraphQL, Ruby on Rails',
+  },
+  {
+    label: 'Cloud & Data',
+    value:
+      'Google Cloud (App Engine, Cloud Storage), Firebase, Cloud Firestore, Microservices',
+  },
+  {
+    label: 'Domains',
+    value:
+      'Blockchain, DeFi, Web3, Crypto Analytics, E-commerce, Technical Leadership',
+  },
+]
+
 export const education = {
   ku: {
     date: 'Aug 2016 – Aug 2020',
-    title: 'Kasetsart University, Software and Knowledge Engineering',
+    role: 'B.E., Software and Knowledge Engineering',
+    org: 'Kasetsart University',
     location: 'Bangkok, Thailand',
-    description: /* html */ `<em>B.E., Software and Knowledge Engineering</em> with First Class Honors (GPA: 3.61/4.00)`,
+    description: 'First Class Honors, GPA: 3.61/4.00',
   },
 }
 
 export const experience = {
   nansen: {
     date: 'Jun 2022 – Present',
-    title: 'Senior Software Engineer at Nansen',
+    role: 'Senior Software Engineer',
+    org: 'Nansen',
     location: 'Remote, Singapore',
     description:
       'Leading blockchain analytics platform providing actionable insights for crypto investors.',
@@ -22,7 +46,8 @@ export const experience = {
   },
   apeboard: {
     date: 'Aug 2021 – Jun 2022',
-    title: 'Co-founder & Chief Technology Officer at Ape Board',
+    role: 'Co-founder & Chief Technology Officer',
+    org: 'Ape Board',
     location: 'Remote, Singapore',
     description: 'Industry-leading Multi-chain DeFi Dashboard.',
     list: [
@@ -32,7 +57,8 @@ export const experience = {
   },
   scb10x: {
     date: 'Jun 2020 – Aug 2021',
-    title: 'Software Engineer at SCB 10X',
+    role: 'Software Engineer',
+    org: 'SCB 10X',
     location: 'Bangkok, Thailand',
     description:
       'Part of SCB 10X’s Venture Builder team under Siam Commercial Bank (SCB).',
@@ -44,7 +70,8 @@ export const experience = {
   },
   cleverse: {
     date: 'Aug 2019 – Jun 2020',
-    title: 'Software Engineer Intern & Part-time at Cleverse',
+    role: 'Software Engineer Intern & Part-time',
+    org: 'Cleverse',
     location: 'Bangkok, Thailand',
     description:
       'Venture-building company creating and scaling tech startups across various industries.',
@@ -56,7 +83,8 @@ export const experience = {
   },
   omnivirt: {
     date: 'Jun 2019 – Aug 2019',
-    title: 'Software Engineer Intern at OmniVirt',
+    role: 'Software Engineer Intern',
+    org: 'OmniVirt',
     location: 'San Francisco, CA',
     description:
       'Internship at a Silicon Valley-based tech startup (acquired by Facebook), specializing in immersive advertising (3D, VR/AR, 360°).',
@@ -68,7 +96,8 @@ export const experience = {
   },
   nisitgen: {
     date: 'Jun 2018 – Aug 2019',
-    title: 'Co-founder & Chief Technology Officer at Nisit Gen',
+    role: 'Co-founder & Chief Technology Officer',
+    org: 'Nisit Gen',
     location: 'Bangkok, Thailand',
     description:
       'Co-founded a startup focused on enhancing university student opportunities and self-improvement.',
@@ -80,7 +109,8 @@ export const experience = {
   },
   wongnai: {
     date: 'Jun 2018 – Aug 2018',
-    title: 'Software Engineer Intern at Wongnai Media Co., Ltd.',
+    role: 'Software Engineer Intern',
+    org: 'Wongnai Media Co., Ltd.',
     location: 'Bangkok, Thailand',
     description:
       'Interned at Wongnai Media, Thailand’s largest restaurant review platform.',
@@ -91,7 +121,8 @@ export const experience = {
   },
   // sellsuki: {
   //   date: 'Jun 2017 - Aug 2017',
-  //   title: 'Software Engineer Intern at Sellsuki Co., Ltd.',
+  //   role: 'Software Engineer Intern',
+  //   org: 'Sellsuki Co., Ltd.',
   //   location: 'Bangkok, Thailand',
   //   description:
   //     'Interned at Sellsuki, a tech startup specializing in omnichannel e-commerce (acquired by LINE Corporation).',
@@ -155,7 +186,7 @@ export const speaker = {
 
 export const awards = {
   thairath: {
-    date: 'March 2021',
+    date: 'Mar 2021',
     title: /* html */ `First Runner-Up at <i>Thairath Online Hackathon: "The Future of Publishers"</i>`,
     description:
       'Developed an online consumer research and survey platform where users earn money by completing surveys, leveraging Next.js, LINE Messaging API, and Cloud Firestore.',
@@ -167,25 +198,25 @@ export const awards = {
       'Created a chatbot powered by smart AI to connect condominium residents with resources, utilizing LINE Messaging API, Express.js, and Google Cloud Vision API.',
   },
   tesco: {
-    date: 'March 2018',
+    date: 'Mar 2018',
     title: /* html */ `First Runner-Up at <i>Tesco Lotus Hackathon: "Revolutionizing Retail Towards Thailand 4.0"</i>`,
     description:
       'Built an online shopping cart that allows users to create and share buying lists for commission fees, implemented with React, Redux, and Firebase Realtime Database.',
   },
   ywc: {
-    date: 'January 2018',
+    date: 'Jan 2018',
     title: /* html */ `Best Innovation Award at <i>Young Webmaster Camp 15<sup>th</sup></i>`,
     description:
       'Developed a promotion-sharing platform where users gain discounts by sharing promotions, using Vue.js and Firebase Realtime Database.',
   },
   exceed: {
-    date: 'July 2017',
+    date: 'Jul 2017',
     title: /* html */ `Best Software Award at <i>eXceed Camp 14<sup>th</sup></i>`,
     description:
       'Created a smart IoT water bottle that tracks water consumption behavior and provides suggestions, using jQuery and Arduino as a sensor device.',
   },
   localhackday: {
-    date: 'December 2016',
+    date: 'Dec 2016',
     title: /* html */ `First Place at <i>Local Hack Day Hackathon</i>, hosted by <i>GitHub</i> and <i>Major League Hacking</i>`,
     description:
       'Won with a mobile app that acts as a customizable remote control for computer shortcuts, built using Java for both Android and Desktop applications.',

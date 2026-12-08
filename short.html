@@ -4,8 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Resume</title>
+  <title>Kongpon Charanwattanakit - Resume</title>
+  <meta name="author" content="Kongpon Charanwattanakit">
+  <meta name="description" content="Resume of Kongpon Charanwattanakit, Senior Software Engineer">
   <link href="https://fonts.googleapis.com/css?family=Crimson+Text:400,400i,600,600i,700,700i&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="./A4.css">
@@ -13,56 +14,37 @@
 </head>
 
 <body style="--bleeding: 0.5cm; --margin: 0.2cm;">
-  <!-- 1st Page -->
-
-  <div class="page">
+  <main class="page">
     <div class="container">
       <div class="header-data"></div>
-      <div class="section">
-        <div class="experience">
-          <div class="section__label">
-            <span>Education</span>
-          </div>
-          <div id="education-data"></div>
-        </div>
-      </div>
-      <div class="section">
-        <div class="experience">
-          <div class="section__label">
-            <span>Work Experience</span>
-          </div>
-          <div id="experience-data"></div>
-        </div>
-      </div>
-      <div class="section section-full">
-        <div class="experience">
-          <div class="section__label">
-            <span>Public Engagements</span>
-          </div>
-          <div id="speaker-data"></div>
-        </div>
-      </div>
-      <div class="section section-full">
-        <div class="experience">
-          <div class="section__label">
-            <span>Honors and Awards</span>
-          </div>
-          <div id="awards-data"></div>
-        </div>
-      </div>
-      <div class="section section-full">
-        <div class="experience">
-          <div class="section__label">
-            <span>Additional Experience</span>
-          </div>
-          <div id="extra-data"></div>
-        </div>
-      </div>
+      <section class="section">
+        <h2 class="section__label">Work Experience</h2>
+        <div id="experience-data"></div>
+      </section>
+      <section class="section">
+        <h2 class="section__label">Education</h2>
+        <div id="education-data"></div>
+      </section>
+      <section class="section section-full">
+        <h2 class="section__label">Skills</h2>
+        <div id="skills-data"></div>
+      </section>
+      <section class="section section-full">
+        <h2 class="section__label">Speaking Engagements</h2>
+        <div id="speaker-data"></div>
+      </section>
+      <section class="section section-full">
+        <h2 class="section__label">Honors and Awards</h2>
+        <div id="awards-data"></div>
+      </section>
+      <section class="section section-full">
+        <h2 class="section__label">Leadership and Activities</h2>
+        <div id="extra-data"></div>
+      </section>
     </div>
-  </div>
+  </main>
 
   <script type="module" src="short.js"></script>
-
 </body>
 
 </html>
