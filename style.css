@@ -29,66 +29,117 @@ i {
 }
 
 .top-block {
-  margin: 0 auto 1.5rem;
+  margin: 0 auto 2rem;
   padding-bottom: 1rem;
   border-bottom: 0.2rem solid #212121;
-  text-align: center;
 }
 .top-block__name {
-  font-size: 2.8rem;
-  font-weight: 700;
   margin: 0;
+  font-size: 2.8rem;
+  text-align: center;
+  font-weight: 700;
 }
 .top-block__address {
   font-size: 2rem;
   font-weight: 600;
-  margin: 0;
+  display: block;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+}
+.top-block__address-center {
+  text-align: center;
+}
+.top-block__address-left {
+  text-align: left;
+}
+.top-block__address-right {
+  text-align: right;
+}
+.top-block__address-spacer::after {
+  content: '|';
+  margin: 0 5px;
 }
 
 .section {
+  /* border-top: 0.2rem solid #212121; */
   padding-top: 0.5rem;
-  margin-bottom: 0.6rem;
+  margin-bottom: 1rem;
 }
 .section__label {
+  margin-top: 0;
+  font-weight: normal;
   text-transform: uppercase;
   text-decoration: underline;
   font-size: 1.8rem;
+  margin-bottom: 0.75rem;
+}
+.section__label span {
+  margin: 0 0.1rem;
   font-weight: 700;
   letter-spacing: 0.1rem;
-  margin: 0 0 0.75rem;
 }
 
-.item {
-  margin-bottom: 0.6rem;
+.experience__item {
+  margin-bottom: 4px;
 }
-.item__row {
+.experience__item {
   display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 2rem;
+  align-items: flex-start;
 }
-.item__title {
-  font-size: 2.2rem;
-  font-weight: 600;
+.experience__date {
+  width: 17%;
+  flex-shrink: 0;
+  min-height: 0.01rem;
+  line-height: 2.75rem;
+}
+.experience__info {
+  width: 83%;
+  margin-top: -0.2rem;
+}
+.experience__title {
+  margin-bottom: 0;
+}
+.experience__title {
+  display: flex;
+  align-items: flex-start;
+}
+.experience__title-text {
   margin: 0;
+  font-size: 2.2rem;
+  width: 75%;
+  font-weight: 600;
 }
-.item__date {
-  flex-shrink: 0;
-  white-space: nowrap;
+.section-full .experience__title-text {
+  width: 100%;
 }
-.item__sub {
-  font-style: italic;
-}
-.item__location {
+.experience__title-location {
   font-size: 1.6rem;
-  flex-shrink: 0;
+  width: 25%;
+  text-align: right;
+  line-height: 2.75rem;
 }
-.item__text {
-  margin: 0 0 0.5rem;
+.experience__text {
+  width: 85%;
 }
-.item ul {
+.section-full .experience__text {
+  width: 100%;
+}
+.experience__text > p {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+.experience__text span {
+  text-decoration: underline;
+}
+.experience__text ul,
+.experience__text ol {
   margin: 0 0 0.8rem;
-  padding-left: 3rem;
+  list-style-position: outside;
+  padding-left: 5rem;
+}
+
+sup {
+  line-height: 0;
 }
 
 .skills {
@@ -98,8 +149,4 @@ i {
 }
 .skills strong {
   font-weight: 600;
-}
-
-sup {
-  line-height: 0;
 }

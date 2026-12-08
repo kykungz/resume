@@ -1,32 +1,22 @@
 export const skills = [
   {
-    label: 'Languages',
-    value: 'TypeScript, JavaScript, HTML, CSS, Ruby, Java',
+    label: 'Languages & Frameworks',
+    value:
+      'TypeScript, JavaScript, Ruby, Java, React, Next.js, React Native, Redux, Vue.js, Node.js, Express.js, GraphQL, Ruby on Rails',
   },
   {
-    label: 'Frameworks',
+    label: 'Cloud & Domains',
     value:
-      'React, Next.js, React Native, Redux, Vue.js, Node.js, Express.js, GraphQL, Ruby on Rails',
-  },
-  {
-    label: 'Cloud & Data',
-    value:
-      'Google Cloud (App Engine, Cloud Storage), Firebase, Cloud Firestore, Microservices',
-  },
-  {
-    label: 'Domains',
-    value:
-      'Blockchain, DeFi, Web3, Crypto Analytics, E-commerce, Technical Leadership',
+      'Google Cloud, Firebase, Cloud Firestore, Microservices, Blockchain, DeFi, Web3, E-commerce, Technical Leadership',
   },
 ]
 
 export const education = {
   ku: {
     date: 'Aug 2016 – Aug 2020',
-    role: 'B.E., Software and Knowledge Engineering',
-    org: 'Kasetsart University',
+    title: 'Kasetsart University, Software and Knowledge Engineering',
     location: 'Bangkok, Thailand',
-    description: 'First Class Honors, GPA: 3.61/4.00',
+    description: /* html */ `<em>B.E., Software and Knowledge Engineering</em> with First Class Honors (GPA: 3.61/4.00)`,
   },
 }
 
