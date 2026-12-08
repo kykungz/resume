@@ -9,11 +9,9 @@ const short = {
     speaker.riseRethink,
     speaker.blockchainThailand,
     speaker.thaiProgrammer,
-    speaker.kuBlockchain,
-    speaker.devsSpeak,
   ],
-  awards: [awards.thairath, awards.siriventure, awards.tesco, awards.ywc],
-  extra: [extra.msp, extra.yeah],
+  awards: [awards.thairath, awards.siriventure],
+  extra: [extra.yeah],
 }
 
 render(short)

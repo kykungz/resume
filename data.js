@@ -2,12 +2,12 @@ export const skills = [
   {
     label: 'Languages & Frameworks',
     value:
-      'TypeScript, JavaScript, Ruby, Java, React, Next.js, React Native, Redux, Vue.js, Node.js, Express.js, GraphQL, Ruby on Rails',
+      'TypeScript, JavaScript, SQL, React, Next.js, React Native, Node.js, GraphQL, ethers.js',
   },
   {
-    label: 'Cloud & Domains',
+    label: 'Infrastructure & Data',
     value:
-      'Google Cloud, Firebase, Cloud Firestore, Microservices, Blockchain, DeFi, Web3, E-commerce, Technical Leadership',
+      'Terraform, Google Cloud (GKE, Cloud SQL, KMS, Cloud Armor), Kubernetes, Helm, Istio, Cloudflare, PostgreSQL, ClickHouse, Valkey/Redis, OpenTelemetry',
   },
 ]
 
@@ -29,9 +29,13 @@ export const experience = {
     description:
       'Leading blockchain analytics platform providing actionable insights for crypto investors.',
     list: [
+      'Built Nansen Trade’s production infrastructure from scratch with Terraform on GCP (GKE, Istio, Gateway API, Cloud SQL, Valkey, Cloud CDN, Cloudflare); now own infrastructure for all products, incl. Superapp, Weaver, and Auth.',
+      'Built the infrastructure for the High-Security Enclave that runs Weaver, Nansen’s trading API: isolated GCP projects with zero human access and signed-image-only deploys.',
+      'Led Superapp’s full migration from Cloud Run to GKE and Helm, built the shared application Helm chart, and moved the frontend to CDN-served static hosting on GCS.',
+      'Set up observability and on-call for Trade: OpenTelemetry tracing, Grafana alerts paged through Grafana OnCall, and private cluster access for engineers over Tailscale.',
+      'Sped up CI by moving to a pnpm/Turborepo monorepo with a remote build cache on GCS.',
       'Served as the Technical Lead for the Portfolio team, driving over 300K new users to the app.',
-      'Led the technical rewrite of app.nansen.ai, significantly improving performance and developer experience.',
-      'Promoted to Senior Software Engineer within 5 months, becoming the fastest-promoted employee in the company’s history.',
+      'Led the rewrite of app.nansen.ai from a legacy Python web app to React and TypeScript.',
     ],
   },
   apeboard: {
@@ -39,10 +43,12 @@ export const experience = {
     role: 'Co-founder & Chief Technology Officer',
     org: 'Ape Board',
     location: 'Remote, Singapore',
-    description: 'Industry-leading Multi-chain DeFi Dashboard.',
+    description:
+      'DeFi portfolio tracker for 375+ protocols on 33 chains; acquired by Nansen in May 2022 ($10M+).',
     list: [
-      'Co-founded and scaled a multi-chain DeFi platform to over 2.4M global users within a year.',
-      'Designed and implemented cutting-edge technology infrastructure in the emerging DeFi space, setting industry standards for future projects.',
+      'Co-founded and scaled the platform to 2.4M+ users in a year, leading to its acquisition.',
+      'Built on-chain DeFi pricing from liquidity pools and per-address farming position lookups, plus the TypeScript backend and indexers.',
+      'Open source: published a registry of DeFi farming contracts for community contributions, plus public forks of Terra’s hive-graph and ethers.js (Multicall, batched JSON-RPC).',
     ],
   },
   scb10x: {
@@ -53,9 +59,9 @@ export const experience = {
     description:
       'Part of SCB 10X’s Venture Builder team under Siam Commercial Bank (SCB).',
     list: [
-      'Technical Lead for GoTripPass, a subscription-based hotel booking platform, enhancing user retention and booking efficiency.',
-      'Led full-stack development of PartyHaan Seller Center, the largest group-buying marketplace in Thailand.',
-      'Headed full-stack development of Mhao-Mhao, a wholesale e-commerce platform, facilitating over hundreds of merchants in onboarding and product listings.',
+      'Technical Lead for GoTripPass, a no-markup hotel subscription: unified 3 supplier APIs (REST, SOAP) into one WebSocket-streamed NestJS search, added self-service listings for hotels without APIs, and built a deals API for partners (OYO, H.I.S., AWC, Chatrium, Erawan).',
+      'Led full-stack development of PartyHaan Seller Center, a group-buying app with 55,000+ users.',
+      'Led full-stack development of Mhao-Mhao, a wholesale marketplace connecting online sellers with brands such as Zwilling, Bodum, and Esprit; launched in 3 months by a team of 5.',
     ],
   },
   cleverse: {
@@ -66,9 +72,9 @@ export const experience = {
     description:
       'Venture-building company creating and scaling tech startups across various industries.',
     list: [
-      'Led full-stack development of a web application using React, GraphQL, and TypeScript.',
-      'Led development of a mobile app using React Native in collaboration with the Thai Government to address COVID-19 challenges, supporting users all over Thailand.',
-      'Established frontend architecture standards using React and TypeScript.',
+      'Led Thailand’s COVID-19 case and news tracking website, shipped in one week (React, Next.js, TypeScript on Vercel) with a headless WordPress CMS and an Airtable back office.',
+      'Scaled it in two days for a feature inside LINE (44M users), replacing per-request calls to slow, rate-limited sources with an hourly ETL precomputing clean data into Google Cloud Storage.',
+      'Led the React Native app for the government’s COVID-19 check-in platform, which reached 24M+ users and 110M+ check-ins.',
     ],
   },
   omnivirt: {
@@ -79,9 +85,8 @@ export const experience = {
     description:
       'Internship at a Silicon Valley-based tech startup (acquired by Facebook), specializing in immersive advertising (3D, VR/AR, 360°).',
     list: [
-      'Developed the Live 3D Demo Conference System, improving collaboration and engagement for advertising clients.',
-      'Enhanced user experience and SEO, increasing platform visibility and traffic by 80%.',
-      'Contributed to full-stack development using React and Ruby on Rails.',
+      'Built a live 3D demo conferencing system for advertising clients with React and Ruby on Rails.',
+      'Improved UX and SEO, increasing platform traffic by 80%.',
     ],
   },
   nisitgen: {
@@ -92,9 +97,8 @@ export const experience = {
     description:
       'Co-founded a startup focused on enhancing university student opportunities and self-improvement.',
     list: [
-      'Developed a student privilege membership platform that gained traction with over 100,000 users in just three months.',
-      'Built the frontend using React and GatsbyJS, delivering a seamless and responsive user experience.',
-      'Engineered a backend system with Node.js, Cloud Firestore, and Google Cloud Storage, deployed efficiently on Google App Engine.',
+      'Built a student privilege membership platform that reached 100,000+ users in three months.',
+      'Built the React/Gatsby frontend and Node.js backend on App Engine with Firestore.',
     ],
   },
   wongnai: {
@@ -105,8 +109,7 @@ export const experience = {
     description:
       'Interned at Wongnai Media, Thailand’s largest restaurant review platform.',
     list: [
-      'Implemented a trip review platform, increasing site traffic and user retention rates by 30%.',
-      'Developed full-stack solutions using React/Redux and microservices with Node.js and GraphQL API Gateway, enhancing scalability and performance.',
+      'Built a trip review platform (React/Redux, Node.js microservices, GraphQL gateway), increasing traffic and retention by 30%.',
     ],
   },
   // sellsuki: {
@@ -221,7 +224,7 @@ export const extra = {
       'Engaged in Microsoft’s program, promoting tech and leading workshops on Microsoft tools and development frameworks.',
   },
   yeah: {
-    date: 'Jun 2018 – 2019',
+    date: 'Jun 2018 – Jun 2019',
     title: 'Board of Directors, Young Entrepreneur Assembly Hub',
     description:
       'Directed Thailand’s largest young entrepreneur group, partnering with 15 universities to inspire innovation.',
