@@ -17,16 +17,18 @@ export const render = (data) => {
       : ''
 
     const locationEl = location
-      ? /* html */ `<div class="experience__title-location">${location}</div>`
+      ? /* html */ `<div class="experience__location">${location}</div>`
       : ''
 
     return /* html */ `
     <div class="experience__item">
-      <div class="experience__date">${date}</div>
+      <div class="experience__date">
+        ${date}
+        ${locationEl}
+      </div>
       <div class="experience__info">
         <div class="experience__title">
           <h3 class="experience__title-text">${heading}</h3>
-          ${locationEl}
         </div>
         <div class="experience__text">
           <p>${description}</p>
